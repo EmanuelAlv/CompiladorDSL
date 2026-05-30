@@ -1,0 +1,2 @@
+entero hora = 18;
+si temperatura == 20 entonces encenderLuces();

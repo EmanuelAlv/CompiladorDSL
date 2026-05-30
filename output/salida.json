@@ -1,0 +1,118 @@
+  {
+  "variables": [
+    {
+      "name": "hora",
+      "type": "entero",
+      "value": 22
+    },
+    {
+      "name": "temperatura",
+      "type": "entero",
+      "value": 30
+    },
+    {
+      "name": "humedad",
+      "type": "entero",
+      "value": 75
+    },
+    {
+      "name": "movimiento",
+      "type": "booleano",
+      "value": true
+    },
+    {
+      "name": "modoNoche",
+      "type": "booleano",
+      "value": true
+    },
+    {
+      "name": "presencia",
+      "type": "booleano",
+      "value": false
+    },
+    {
+      "name": "puertaPrincipal",
+      "type": "texto",
+      "value": "abierta"
+    },
+    {
+      "name": "estadoAlarma",
+      "type": "texto",
+      "value": "desactivada"
+    }
+  ],
+  "rules": [
+    {
+      "condition": {
+        "variable": "hora",
+        "operator": "\u003e\u003d",
+        "value": 18
+      },
+      "action": "encenderLuces"
+    },
+    {
+      "condition": {
+        "variable": "hora",
+        "operator": "\u003e\u003d",
+        "value": 23
+      },
+      "action": "apagarLuces"
+    },
+    {
+      "condition": {
+        "variable": "temperatura",
+        "operator": "\u003e",
+        "value": 28
+      },
+      "action": "encenderLuces"
+    },
+    {
+      "condition": {
+        "variable": "humedad",
+        "operator": "\u003e",
+        "value": 70
+      },
+      "action": "activarAlarma"
+    },
+    {
+      "condition": {
+        "variable": "movimiento",
+        "operator": "\u003d\u003d",
+        "value": true
+      },
+      "action": "activarAlarma"
+    },
+    {
+      "condition": {
+        "variable": "modoNoche",
+        "operator": "\u003d\u003d",
+        "value": true
+      },
+      "action": "cerrarPuerta"
+    },
+    {
+      "condition": {
+        "variable": "presencia",
+        "operator": "\u003d\u003d",
+        "value": false
+      },
+      "action": "apagarLuces"
+    },
+    {
+      "condition": {
+        "variable": "puertaPrincipal",
+        "operator": "\u003d\u003d",
+        "value": "abierta"
+      },
+      "action": "cerrarPuerta"
+    },
+    {
+      "condition": {
+        "variable": "estadoAlarma",
+        "operator": "!\u003d",
+        "value": "activada"
+      },
+      "action": "activarAlarma"
+    }
+  ]
+}

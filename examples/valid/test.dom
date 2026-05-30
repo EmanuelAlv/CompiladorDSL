@@ -1,0 +1,18 @@
+entero hora = 22;
+entero temperatura = 30;
+entero humedad = 75;
+booleano movimiento = verdadero;
+booleano modoNoche = verdadero;
+booleano presencia = falso;
+texto puertaPrincipal = "abierta";
+texto estadoAlarma = "desactivada";
+
+si hora >= 18 entonces encenderLuces();
+si hora >= 23 entonces apagarLuces();
+si temperatura > 28 entonces encenderLuces();
+si humedad > 70 entonces activarAlarma();
+si movimiento == verdadero entonces activarAlarma();
+si modoNoche == verdadero entonces cerrarPuerta();
+si presencia == falso entonces apagarLuces();
+si puertaPrincipal == "abierta" entonces cerrarPuerta();
+si estadoAlarma != "activada" entonces activarAlarma();
