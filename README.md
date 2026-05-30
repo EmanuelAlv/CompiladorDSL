@@ -145,3 +145,9 @@ El siguiente video explica el proyecto, su propósito, funcionamiento general y 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Pu46U1G4udw" title="Video explicativo del proyecto DomoticDSL" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
+## 11. Presentación del proyecto
+
+Para ampliar la información del proyecto, también se puede consultar la presentación preparada en Gamma, donde se resumen los objetivos, estructura, funcionamiento y aspectos principales del compilador DomoticDSL.
+
+[Ver presentación del proyecto en Gamma](https://gamma.app/docs/Compilador-DomoticDSL-en-Java-26-7irh3cxxuo9dwtc)
+
